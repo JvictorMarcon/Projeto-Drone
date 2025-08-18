@@ -1,0 +1,444 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --cor-fundo: #000;
+    --cor-texto: #FFF;
+    --cta: #14AE5C;
+    --cta-hover: #02542d;
+    --font-principal: 'Roboto', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+a {
+    color: inherit;
+    width: auto;
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    font-family: var(--font-principal);
+}
+
+header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 2vw;
+    position: fixed;
+    z-index: 10;
+    background-color: var(--cor-fundo);
+    width: 100%;
+    height: auto;
+}
+
+header .logo {
+    font-size: x-large;
+}
+
+header nav {
+    display: none;
+}
+
+header button {
+    margin-top: 1.3vw;
+    padding: 1vw 2vw;
+    font-size: medium;
+}
+
+button {
+    background-color: var(--cta);
+    color: var(--cor-texto);
+    border: none;
+    padding: 1.3vw;
+    height: 3.9vw;  
+    border-radius: 1vw;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    
+}
+
+button:hover {
+    background-color: var(--cta-hover);
+}
+
+button.watch-video {
+    background-color: whitesmoke;
+    color: #000;
+    border-radius: 2.6vw;
+    padding: 1.3vw 2vw;
+    
+}
+
+button.watch-video:hover {
+    background-color: rgba(255, 255, 255, 0.8);
+}
+
+button.report {
+    background-color: #000;
+    border: whitesmoke solid 0.13vw;
+    border-radius: 2.6vw;
+    padding: 1.3vw 2vw;
+}
+
+button.report:hover {
+    border-color: var(--cta-hover);
+}
+
+.video {
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    z-index: -1;
+}
+
+section {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2vw;
+    text-align: center;
+}
+
+.hero-section {
+    padding-top: 10.4vw;
+}
+
+.itens-hero-section {
+    width: 90%;
+    font-size: 1.25rem;
+    gap: 2.6vw;
+    text-shadow: 0.125em 0.125em 0.3125em #000;
+}
+
+.itens-hero-section h1 {
+    font-size: 2.5em;
+}
+
+.itens-hero-section p {
+    font-size: 1.1em;
+}
+
+.first-page {
+    background-color: var(--cor-fundo);
+    height: 80vh;
+}
+
+.conteudo {
+    width: 90%;
+    font-size: 1em;
+    gap: 2.6vw;
+}
+
+.conteudo h1 {
+    font-size: 1.4em;
+}
+
+.conteudo p {
+    font-size: 1.1em;
+}
+
+.organizacao {
+    width: 90%;
+    flex-direction: column;
+    gap: 2vw;
+    margin-top: 2.6vw;
+}
+
+.organizacao a {
+    width: 100%;
+}
+
+.second-page {
+    min-height: 60vh;
+    position: relative;
+}
+
+.third-page {
+    min-height: auto;
+    padding: 5.2vw 2.6vw;
+    gap: 2.6vw;
+}
+
+.caracteristcs {
+    width: 100%;
+    min-height: 26vh;
+    background-color: rgb(24, 24, 24);
+    border: #000 solid 0.13vw;
+    padding: 2.6vw;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.3vw;
+    font-size: 1em;
+}
+
+.caracteristcs h1 {
+    font-size: 1.5em;
+}
+
+.caracteristcs p {
+    font-size: 1em;
+}
+
+.depoimentos {
+    background-image: url(img/fundo-black.png);
+    background-size: cover;
+    background-position: center;
+    min-height: 80vh;
+    flex-direction: column;
+    padding: 5.2vw 2.6vw;
+    gap: 4vw;
+}
+
+.foto-trabalhador {
+    height: 19.5vw;
+    width: 19.5vw;
+    border-radius: 50%;
+    border: 0.65vw #FFF solid;
+    object-fit: cover;
+}
+
+.texto-depoimento {
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.3vw;
+    justify-content: center;
+    text-align: center;
+    font-size: 1em;
+}
+
+.texto-depoimento h1 {
+    font-size: 1.8em;
+}
+
+.texto-depoimento p {
+    font-size: 1.1em;
+}
+
+.estrelas {
+    font-size: 1.875rem;
+}
+
+.fouth-page { 
+        flex-direction: row; 
+        height: 70vh;
+        gap: 0; 
+    }
+
+    .square-l {
+        width: 45%;
+        text-align: left;
+        padding-top: 6%;
+        padding-left: 2%;
+        padding-right: 2%;
+        font-size: 25px;
+        gap: 25px;
+    }
+
+    .square-r {
+        width: 45%;
+        height: 100%;
+        padding-bottom: 0; 
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .container {
+        height: 65%;
+        width: 90%;
+        padding: 6%;
+        margin-top: 10%;
+        background-color: rgb(234, 233, 233);
+        border-radius: 8px;
+        text-align: left;
+    ;
+               
+    }
+    .formulario {
+        color: black;
+    
+    }
+
+    input {
+    width: 100%;
+    height: 40px; 
+    border-radius: 8px; 
+    padding: 10px;
+    border: 1px solid #ccc; 
+    margin-bottom: 15px; 
+    }
+    
+
+.enviar{
+    width: 100%;
+    height: 40px; 
+    border-radius: 8px; 
+    padding: 10px;
+    border: 1px solid #ccc; 
+    margin-bottom: 15px; 
+    background-color: var(--cta);
+    margin-top: 4%;
+    color: var(--cor-texto);
+    &:hover {
+        background-color: var(--cta-hover); 
+        transition: all 0.3s ease;
+    }
+
+}
+
+.btenviar {
+    width: 100%;
+    height: 50px; 
+    margin-top: 10px; 
+    font-size: 1.1em;
+}
+
+@media (min-width: 768px) {
+    header {
+        flex-direction: row;
+        justify-content: space-around;
+        height: 6.5vh;
+    }
+
+    header .logo {
+        font-size: xx-large;
+        margin-bottom: 0;
+    }
+
+    header nav {
+        display: flex;
+        align-items: center;
+        height: 100%;
+        width: 60%;
+        text-align: end;
+        flex-direction: row-reverse;
+    }
+
+    nav ul {
+        display: flex;
+        list-style: none;
+        gap: 20px;
+    }
+
+    nav li {
+        font-size: large;
+    }
+    
+    header button {
+    margin-bottom: 20px;
+    height: 45px;
+    }
+
+  
+
+    .itens-hero-section {
+        width: 40%;
+        font-size: 2.5rem;
+        gap: 3.9vw;
+    }
+
+    .conteudo {
+        height: 80%;
+        width: 60%;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        font-size: 2.1875rem;
+        gap: 3.9vw;
+    }
+    
+    button.report {
+        scale:1.1 ;
+    }
+    
+    button.watch-video {
+        scale: 1.1;
+    }
+
+    .organizacao {
+        width: 70%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: row;
+        gap: 5.2vw;
+    }
+
+    .third-page {
+        height: 90vh;
+        flex-wrap: wrap;
+        gap: 0;
+    }
+
+    .caracteristcs {
+        width: 33.333%;
+        height: 50%;
+        padding-top: 6%;
+        padding-left: 2%;
+        padding-right: 2%;
+        font-size: inherit;
+    }
+
+    .depoimentos {
+        height: 60vh;
+        flex-direction: row;
+        justify-content: space-evenly;
+    }
+
+    .foto-trabalhador {
+        height: 60%;
+        width: auto;
+        border-width: 0.9vw;
+    }
+
+    .texto-depoimento {
+        width: 35%;
+        text-align: left;
+        gap: 10%;
+        font-size: inherit;
+    }
+
+    .estrelas {
+        font-size: 2.5rem;
+    }
+
+    .fouth-page {
+        flex-direction: row;
+        height: 70vh;
+        gap: 0;
+    }
+
+    .square-l {
+        width: 45%;
+        text-align: left;
+        padding-top: 6%;
+        padding-left: 2%;
+        padding-right: 2%;
+        font-size: 1.5625rem;
+        gap: 3.25vw;
+    }
+
+   
+
+ 
+}
