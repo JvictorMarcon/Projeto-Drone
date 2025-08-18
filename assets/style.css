@@ -137,6 +137,9 @@ section {
     background-color: var(--cor-fundo);
     height: 80vh;
 }
+.first-page h1{
+    font-size: 2.5em;
+}
 
 .conteudo {
     width: 90%;
@@ -225,7 +228,7 @@ section {
 }
 
 .texto-depoimento h1 {
-    font-size: 1.8em;
+    font-size: large;
 }
 
 .texto-depoimento p {
@@ -237,8 +240,8 @@ section {
 }
 
 .fouth-page { 
-        flex-direction: row; 
-        height: 70vh;
+        flex-direction: column; 
+        height: 80vh;
         gap: 0; 
     }
 
@@ -248,7 +251,7 @@ section {
         padding-top: 6%;
         padding-left: 2%;
         padding-right: 2%;
-        font-size: 25px;
+        font-size: large;
         gap: 25px;
     }
 
@@ -262,7 +265,7 @@ section {
     }
 
     .container {
-        height: 65%;
+        height: 90%;
         width: 90%;
         padding: 6%;
         margin-top: 10%;
@@ -437,7 +440,9 @@ section {
         font-size: 1.5625rem;
         gap: 3.25vw;
     }
-
+.container{
+    height: 65%;
+}
    
 
  
